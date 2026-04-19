@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout_home"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#03A9F4"
+    android:padding="20dp">
+
+    <com.example.test.ui.home.SOCProgressView
+        android:id="@+id/socProgressView"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:layout_marginBottom="32dp" />
+
+    <SeekBar
+        android:id="@+id/socSeekBar"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="6"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>

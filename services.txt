@@ -1,0 +1,39 @@
+===== Discovered Services =====
+2025-07-19 16:57:54.989   912-931   BLE_HomeFragment        com.example.ble_app                  D  Service: Generic Access (00001800-0000-1000-8000-00805f9b34fb)
+2025-07-19 16:57:54.989   912-931   Home                    com.example.ble_app                  D  00002a00-0000-1000-8000-00805f9b34fb
+2025-07-19 16:57:54.990   912-931   BLE_HomeFragment        com.example.ble_app                  D    └─ Characteristic: Custom Characteristic
+                                                                                                          UUID: 00002a00-0000-1000-8000-00805f9b34fb
+                                                                                                          Properties: READ | NOTIFY
+2025-07-19 16:57:54.990   912-931   Home                    com.example.ble_app                  D  00002a01-0000-1000-8000-00805f9b34fb
+2025-07-19 16:57:54.990   912-931   BLE_HomeFragment        com.example.ble_app                  D    └─ Characteristic: Custom Characteristic
+                                                                                                          UUID: 00002a01-0000-1000-8000-00805f9b34fb
+                                                                                                          Properties: READ
+2025-07-19 16:57:54.990   912-931   Home                    com.example.ble_app                  D  00002a04-0000-1000-8000-00805f9b34fb
+2025-07-19 16:57:54.990   912-931   BLE_HomeFragment        com.example.ble_app                  D    └─ Characteristic: Custom Characteristic
+                                                                                                          UUID: 00002a04-0000-1000-8000-00805f9b34fb
+                                                                                                          Properties: READ
+2025-07-19 16:57:54.990   912-931   BLE_HomeFragment        com.example.ble_app                  D  Service: Generic Attribute (00001801-0000-1000-8000-00805f9b34fb)
+2025-07-19 16:57:54.990   912-931   Home                    com.example.ble_app                  D  00002a05-0000-1000-8000-00805f9b34fb
+2025-07-19 16:57:54.990   912-931   BLE_HomeFragment        com.example.ble_app                  D    └─ Characteristic: Custom Characteristic
+                                                                                                          UUID: 00002a05-0000-1000-8000-00805f9b34fb
+                                                                                                          Properties: INDICATE
+2025-07-19 16:57:54.990   912-931   BLE_HomeFragment        com.example.ble_app                  D  Service: Device Information (0000180a-0000-1000-8000-00805f9b34fb)
+2025-07-19 16:57:54.991   912-931   Home                    com.example.ble_app                  D  00002a50-0000-1000-8000-00805f9b34fb
+2025-07-19 16:57:54.991   912-931   BLE_HomeFragment        com.example.ble_app                  D    └─ Characteristic: Custom Characteristic
+                                                                                                          UUID: 00002a50-0000-1000-8000-00805f9b34fb
+                                                                                                          Properties: READ
+2025-07-19 16:57:54.991   912-931   BLE_HomeFragment        com.example.ble_app                  D  Service: Custom Service (0000ff00) (0000ff00-0000-1000-8000-00805f9b34fb)
+2025-07-19 16:57:54.991   912-931   Home                    com.example.ble_app                  D  0000ff01-0000-1000-8000-00805f9b34fb
+2025-07-19 16:57:54.991   912-931   BLE_HomeFragment        com.example.ble_app                  D    └─ Characteristic: Custom Characteristic
+                                                                                                          UUID: 0000ff01-0000-1000-8000-00805f9b34fb
+                                                                                                          Properties: READ | NOTIFY
+2025-07-19 16:57:54.991   912-931   Home                    com.example.ble_app                  D  0000ff02-0000-1000-8000-00805f9b34fb
+2025-07-19 16:57:54.991   912-931   BLE_HomeFragment        com.example.ble_app                  D    └─ Characteristic: Custom Characteristic
+                                                                                                          UUID: 0000ff02-0000-1000-8000-00805f9b34fb
+                                                                                                          Properties: READ
+2025-07-19 16:57:54.991   912-931   BLE_HomeFragment        com.example.ble_app                  D  Service: Custom Service (0000fa00) (0000fa00-0000-1000-8000-00805f9b34fb)
+2025-07-19 16:57:54.991   912-931   Home                    com.example.ble_app                  D  0000fa01-0000-1000-8000-00805f9b34fb
+2025-07-19 16:57:54.991   912-931   BLE_HomeFragment        com.example.ble_app                  D    └─ Characteristic: Custom Characteristic
+                                                                                                          UUID: 0000fa01-0000-1000-8000-00805f9b34fb
+                                                                                                          Properties: READ | NOTIFY
+2025-07-19 16:57:54.992   912-931   BLE_HomeFragment        com.example.ble_app                  D  ===== End of Services =====
